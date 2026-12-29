@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#FAF9F3">
+
+    <title>Create account | FoodieWe</title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="images/logo.svg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+    <script defer
+        src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js">
+    </script>
+
+    <script defer src="js/app.js"></script>
+
+</head>
+
+<body>
+
+    <main class="auth-page">
+
+        <!-- LEFT: FOOD PHOTOGRAPHY -->
+
+        <section class="auth-visual"
+                 aria-label="FoodieWe food photography">
+
+            <div class="visual-badge">
+
+                <i data-lucide="heart"></i>
+
+                Made for food lovers.
+
+            </div>
+
+            <div class="visual-content">
+
+                <span class="eyebrow">
+                    A little more delicious
+                </span>
+
+                <h1>
+                    Your cravings.<br>
+                    <span>Our passion.</span>
+                </h1>
+
+                <p>
+                    Discover new favourites, enjoy comforting
+                    classics and make every meal a happy moment.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- RIGHT: REGISTRATION FORM -->
+
+        <section class="auth-main">
+
+            <div class="auth-form-container">
+
+                <!-- Animated logo -->
+
+                <a href="index.html"
+                   class="brand"
+                   aria-label="FoodieWe home">
+
+                    <img src="images/logo.svg"
+                         class="brand-icon"
+                         alt="">
+
+                    <span class="brand-name">
+                        foodie<span>We.</span>
+                    </span>
+
+                </a>
+
+                <!-- Heading -->
+
+                <div class="auth-heading">
+
+                    <span class="eyebrow">
+                        Join the foodie family
+                    </span>
+
+                    <h2>Create your account.</h2>
+
+                    <p>
+                        Your next delicious adventure
+                        starts here.
+                    </p>
+
+                </div>
+
+                <!-- REGISTRATION FORM -->
+
+                <form action="register"
+                      method="post"
+                      data-loading>
+
+                    <!-- Username -->
+
+                    <div class="form-group">
+
+                        <label for="username">
+                            Full name
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i data-lucide="user-round"></i>
+
+                            <input type="text"
+                                   id="username"
+                                   name="username"
+                                   class="form-control"
+                                   placeholder="Enter your full name"
+                                   autocomplete="name"
+                                   maxlength="100"
+                                   required>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Email -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email address
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i data-lucide="mail"></i>
+
+                            <input type="email"
+                                   id="email"
+                                   name="email"
+                                   class="form-control"
+                                   placeholder="you@example.com"
+                                   autocomplete="email"
+                                   maxlength="150"
+                                   required>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Password -->
+
+                    <div class="form-group">
+
+                        <label for="password">
+                            Password
+                        </label>
+
+                        <div class="input-wrapper password-wrapper">
+
+                            <i data-lucide="lock-keyhole"></i>
+
+                            <input type="password"
+                                   id="password"
+                                   name="password"
+                                   class="form-control"
+                                   placeholder="Create a password"
+                                   autocomplete="new-password"
+                                   minlength="8"
+                                   maxlength="72"
+                                   aria-describedby="passwordHint"
+                                   required>
+
+                            <button type="button"
+                                    class="password-toggle"
+                                    data-toggle-password="password"
+                                    aria-label="Show password">
+
+                                <i data-lucide="eye"></i>
+
+                            </button>
+
+                        </div>
+
+                        <small class="field-hint"
+                               id="passwordHint">
+
+                            Use at least 8 characters.
+                            Maximum 72 UTF-8 bytes.
+
+                        </small>
+
+                    </div>
+
+                    <!-- Delivery address -->
+
+                    <div class="form-group">
+
+                        <label for="address">
+                            Delivery address
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i data-lucide="map-pin"></i>
+
+                            <textarea id="address"
+                                      name="address"
+                                      class="form-control"
+                                      placeholder="House number, street, area and city"
+                                      autocomplete="street-address"
+                                      rows="3"
+                                      maxlength="500"
+                                      required></textarea>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Submit button -->
+
+                    <button type="submit"
+                            class="btn btn-primary auth-submit">
+
+                        <span>Create account</span>
+
+                        <i data-lucide="arrow-up-right"></i>
+
+                    </button>
+
+                </form>
+
+                <!-- Login link -->
+
+                <p class="auth-switch">
+
+                    Already have an account?
+
+                    <a href="login.html">
+                        Sign in
+                    </a>
+
+                </p>
+
+                <div class="auth-note">
+
+                    <i data-lucide="shield-check"></i>
+
+                    Your password is stored as a secure hash.
+
+                </div>
+
+                <p class="auth-copyright">
+
+                    FoodieWe &middot; Good food. Good mood.
+
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
