@@ -65,7 +65,7 @@ FoodDeliveryApp/
 
 ## Author
 
-Sindhu
+Gagana Sindhu
 
 GitHub: https://github.com/sindhu182004
 
